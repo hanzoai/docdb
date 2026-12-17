@@ -19,7 +19,7 @@ import (
 
 	"github.com/AlekSi/lazyerrors"
 	"github.com/FerretDB/wire/wirebson"
-	"github.com/zap-proto/zip"
+	"zap-proto.io/zip"
 	"go.mongodb.org/mongo-driver/v2/bson"
 
 	"github.com/hanzoai/docdb/internal/dataapi/api"

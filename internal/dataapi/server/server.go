@@ -26,7 +26,7 @@ import (
 	"github.com/AlekSi/lazyerrors"
 	"github.com/FerretDB/wire/wirebson"
 	"github.com/xdg-go/scram"
-	"github.com/zap-proto/zip"
+	"zap-proto.io/zip"
 
 	"github.com/hanzoai/docdb/internal/clientconn/conninfo"
 	"github.com/hanzoai/docdb/internal/dataapi/api"

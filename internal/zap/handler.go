@@ -9,7 +9,7 @@ import (
 	"github.com/jackc/pgx/v5"
 
 	"github.com/hanzoai/docdb/internal/documentdb"
-	zaplib "github.com/luxfi/zap"
+	zaplib "lux.network/zap"
 )
 
 // ZAP message type for DocumentDB operations.

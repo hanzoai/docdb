@@ -24,7 +24,7 @@ import (
 	"github.com/AlekSi/lazyerrors"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 	"github.com/prometheus/client_golang/prometheus"
-	"github.com/zap-proto/zip"
+	"zap-proto.io/zip"
 
 	"github.com/hanzoai/docdb/build/version"
 	"github.com/hanzoai/docdb/internal/clientconn/conninfo"

@@ -22,7 +22,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/zap-proto/zip"
+	"zap-proto.io/zip"
 )
 
 // assertSame asserts that the app and the [http.ServeMux] answer req identically.

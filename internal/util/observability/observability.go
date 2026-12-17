@@ -25,7 +25,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	luxtrace "github.com/luxfi/trace"
+	luxtrace "lux.network/trace"
 	"go.opentelemetry.io/otel"
 	otelsdkresource "go.opentelemetry.io/otel/sdk/resource"
 	otelsdktrace "go.opentelemetry.io/otel/sdk/trace"

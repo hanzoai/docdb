@@ -28,9 +28,9 @@ import (
 	"net"
 	"net/http"
 
-	luxlog "github.com/luxfi/log"
-	"github.com/zap-proto/fiber/v3"
-	"github.com/zap-proto/zip"
+	luxlog "lux.network/log"
+	"zap-proto.io/fiber/v3"
+	"zap-proto.io/zip"
 
 	"github.com/hanzoai/docdb/internal/util/ctxutil"
 	"github.com/hanzoai/docdb/internal/util/logging"

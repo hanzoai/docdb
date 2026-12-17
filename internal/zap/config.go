@@ -41,7 +41,7 @@ func nodeID() string {
 
 // Port returns the TCP port named by a --listen-zap-addr value.
 //
-// The host must be empty. [github.com/luxfi/zap] binds every interface —
+// The host must be empty. [lux.network/zap] binds every interface —
 // Node.Start listens on fmt.Sprintf(":%d", port) and NodeConfig has no field
 // to say otherwise — so a host here would be an instruction this package
 // cannot carry out. Accepting "127.0.0.1:9654" and then listening on every

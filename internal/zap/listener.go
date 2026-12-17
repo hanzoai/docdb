@@ -5,7 +5,7 @@ import (
 	"log/slog"
 
 	"github.com/hanzoai/docdb/internal/documentdb"
-	zaplib "github.com/luxfi/zap"
+	zaplib "lux.network/zap"
 )
 
 // Listener manages a ZAP node that accepts binary protocol connections

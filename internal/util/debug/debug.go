@@ -34,7 +34,7 @@ import (
 	"github.com/arl/statsviz"
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
-	"github.com/zap-proto/zip"
+	"zap-proto.io/zip"
 	_ "golang.org/x/net/trace"
 
 	"github.com/hanzoai/docdb/internal/util/must"
