@@ -2,7 +2,7 @@
 // https://github.com/cloudwego/eino#dependencies
 module github.com/hanzoai/docdb/tools/mcphost
 
-go 1.26.4
+go 1.27.1
 
 
 tool github.com/mark3labs/mcphost

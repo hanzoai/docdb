@@ -1,6 +1,6 @@
 module github.com/hanzoai/docdb/tools
 
-go 1.26.4
+go 1.27.1
 
 // replace github.com/FerretDB/wire => ../../wire
 
