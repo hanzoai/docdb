@@ -25,11 +25,11 @@ import (
 	"sync/atomic"
 	"time"
 
-	luxtrace "lux.network/trace"
 	"go.opentelemetry.io/otel"
 	otelsdkresource "go.opentelemetry.io/otel/sdk/resource"
 	otelsdktrace "go.opentelemetry.io/otel/sdk/trace"
 	otelsemconv "go.opentelemetry.io/otel/semconv/v1.34.0"
+	luxtrace "lux.network/trace"
 
 	"github.com/hanzoai/docdb/build/version"
 	"github.com/hanzoai/docdb/internal/util/ctxutil"
